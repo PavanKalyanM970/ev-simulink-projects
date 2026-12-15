@@ -25,6 +25,6 @@ ESP32 firmware sketch, wiring diagram for the relay, and a status read-back endp
 
 ## Author
 
-Munavath Pavan Kalyan. [LinkedIn](https://www.linkedin.com/in/m-kalyan-eee) · [GitHub](https://github.com/Mpkpavan143)
+Munavath Pavan Kalyan. [LinkedIn](https://www.linkedin.com/in/m-kalyan-eee) · [GitHub](https://github.com/pavankalyanM970)
 
 Back to the [main README](../README.md).

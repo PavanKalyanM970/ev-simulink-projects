@@ -160,6 +160,6 @@ estimation, inverter loss and thermal study in PLECS.
 ## Author
 **Munavath Pavan Kalyan**, M.Tech (Electric Vehicles), IIT Madras.
 
-[LinkedIn](https://www.linkedin.com/in/m-kalyan-eee) · [Email](mailto:mpkkalyan@gmail.com) · [GitHub profile](https://github.com/Mpkpavan143)
+[LinkedIn](https://www.linkedin.com/in/m-kalyan-eee) · [Email](mailto:mpkkalyan@gmail.com) · [GitHub profile](https://github.com/pavankalyanM970)
 
 Released under the MIT licence (see [LICENSE](LICENSE)).
